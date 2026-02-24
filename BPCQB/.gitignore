@@ -1,0 +1,19 @@
+# .gitignore for BPCQB
+
+# Local secrets
+secrets.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+
+# Rider
+.idea/
+
+# Resharper
+_ReSharper*/
